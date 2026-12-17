@@ -5,6 +5,7 @@
  */
 
 #include <stdio.h>
+#include "student.h"
 
 /* Prints the list of options the user can choose from */
 void print_menu(void)
