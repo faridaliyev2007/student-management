@@ -6,6 +6,7 @@
 
 #include <stdio.h>
 #include "student.h"
+#include "input.h"
 
 /* Prints the list of options the user can choose from */
 void print_menu(void)
@@ -20,7 +21,6 @@ void print_menu(void)
     printf("7. Sort students\n");
     printf("8. Show number of students\n");
     printf("0. Exit\n");
-    printf("Your choice: ");
 }
 
 int main(void)
@@ -29,7 +29,7 @@ int main(void)
 
     do {
         print_menu();
-        scanf("%d", &choice);
+        choice = read_int("Your choice: ", 0, 8);
 
         switch (choice) {
             case 1: printf("Add: not ready yet\n");    break;
